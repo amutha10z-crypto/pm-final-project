@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RouteLogic Velocity: future-state journey map</title>
+<style>
+:root{--bg:#f2f5f7;--card:#fff;--ink:#14232e;--mute:#51636f;--route:#0b7a75;--pain:#a4491f;--line:#c9d3da;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a21;--card:#17252e;--ink:#e6eef2;--mute:#9db0bb;--route:#3cc2b8;--pain:#f0a47c;--line:#2d414d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;padding:32px 20px 48px}
+main{max-width:1080px;margin:0 auto}
+h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.lede{color:var(--mute);max-width:70ch;margin:0 0 36px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+ol::before{content:"";position:absolute;left:4%;right:4%;top:19px;height:3px;background:repeating-linear-gradient(90deg,var(--route) 0 14px,transparent 14px 22px)}
+li{position:relative;padding-top:50px}
+.node{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--route);color:var(--bg);font-weight:600;display:grid;place-items:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;height:100%}
+h2{font-size:1.1rem;margin:0 0 12px}
+dt{font-size:.8rem;color:var(--mute);margin-top:12px}
+dd{margin:2px 0 0}
+dd.pain{color:var(--pain)}
+.wins{margin-top:40px;border-top:2px solid var(--route);padding-top:20px}
+.wins h2{font-size:1.2rem}
+.wins ol{display:block}
+.wins ol::before{display:none}
+.wins li{padding:0 0 10px 28px;position:relative}
+.wins li::before{content:counter(w);counter-increment:w;position:absolute;left:0;color:var(--route);font-weight:600}
+.wins ol{counter-reset:w}
+@media (max-width:820px){
+ol{grid-template-columns:1fr;gap:16px}
+ol::before{left:19px;right:auto;top:20px;bottom:20px;width:3px;height:auto;background:repeating-linear-gradient(180deg,var(--route) 0 14px,transparent 14px 22px)}
+li{padding:0 0 0 56px}
+}
+.wins li{padding-top:0}
+</style>
+</head>
+<body>
+<main>
+<h1>RouteLogic Velocity: future-state journey</h1>
+<p class="lede">Persona: a frontline fleet coordinator at an enterprise customer, managing real-time deliveries and routes through the shift. Goal: coordinate routes and resolve delivery issues quickly so critical fleet operations keep running on time.</p>
+
+<ol aria-label="Four-stage future-state journey">
+<li><span class="node" aria-hidden="true">1</span><div class="card"><h2>Start the shift</h2><dl>
+<dt>User action</dt><dd>Opens priority view → sees every live delivery on one screen.</dd>
+<dt>Internal state</dt><dd>Oriented and calm; nothing to hunt for.</dd>
+<dt>Pain point addressed</dt><dd class="pain">Piecing status together across RouteLogic, spreadsheets and Google Maps.</dd></dl></div></li>
+<li><span class="node" aria-hidden="true">2</span><div class="card"><h2>Spot the issue</h2><dl>
+<dt>User action</dt><dd>Taps a flagged delivery → sees route, status and options together.</dd>
+<dt>Internal state</dt><dd>Alert but confident; the next step is obvious.</dd>
+<dt>Pain point addressed</dt><dd class="pain">Leaving the tool to check maps and competing apps.</dd></dl></div></li>
+<li><span class="node" aria-hidden="true">3</span><div class="card"><h2>Fix it fast</h2><dl>
+<dt>User action</dt><dd>Reroutes or reassigns in a few taps → resolves issues without call chains.</dd>
+<dt>Internal state</dt><dd>In control; moving at the speed of the shift.</dd>
+<dt>Pain point addressed</dt><dd class="pain">Manual coordination by phone calls and spreadsheet edits.</dd></dl></div></li>
+<li><span class="node" aria-hidden="true">4</span><div class="card"><h2>Close the loop</h2><dl>
+<dt>User action</dt><dd>Confirms the change → team and customer see it without manual updates.</dd>
+<dt>Internal state</dt><dd>Trusts the tool; ready for the next delivery.</dd>
+<dt>Pain point addressed</dt><dd class="pain">Re-entering updates elsewhere because RouteLogic felt too slow.</dd></dl></div></li>
+</ol>
+
+<section class="wins">
+<h2>Competitive advantages over the manual workaround</h2>
+<ol>
+<li>One place instead of spreadsheets, maps, calls and rival apps → faster decisions.</li>
+<li>Fewer steps per delivery issue → less time lost mid-shift.</li>
+<li>Advanced capabilities appear only when needed → everyday work stays simple.</li>
+</ol>
+</section>
+</main>
+</body>
+</html>
