@@ -1,23 +1,42 @@
-# Roadmap, PRD & Prototype
+# Feature Roadmap, Module 4 · RouteLogic Velocity
 
-> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 1 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Exercise 2 PRD sprint lands in `prd-and-prototype.md`.)
+**Team:** 2 engineers + 1 designer + 1 CS lead
 
-## High-level product roadmap
+## Strategic anchors
+- **Persona:** A frontline fleet coordinator at an enterprise customer who manages real-time deliveries and routes throughout the shift.
+- **Primary metric:** the leading indicator that tells you the gap is closing: Reduce daily time lost to manual workarounds from 31 minutes to less than 15 minutes per coordinator.
+- **Moment of misery:** Moment of misery / red flag #1 (e.g., “user gave up after 3 tries”): Choice overload + poor recommendations → users leave without watching Moment of misery / red flag #2: Playback failures and buffering crashes → users switch to another app Moment of misery / red flag #3: Broken cross-device continuity (My List & Resume) → users cannot continue content
+- **Guardrail:** Maintain or improve core dispatch feature adoption and route-assignment performance, ensuring simplification does not negatively impact dispatch efficiency or operational accuracy.
 
-_Future direction, key milestones, and phased execution over time._
+## Scoring
+| Feature | Value | Effort | Quadrant | Decision | Rationale |
+|---|---|---|---|---|---|
+| B1 One-Click Compliance Checklist | 5 | 2 | Quick Win | Now | Attacks the biggest chunk (14.6 min); scope to one pre-filled form |
+| B2 Smart Daily Report Auto-Fill | 4 | 4 | Major Project | Next | Strong for the metric, but AI is too heavy for a 4-week pilot. |
+| B3 Shift Handoff Wizard | 5 | 2 | Quick Win | Now | Saves ~6.8 min/day of the 31-min gap; guided flow is small. |
+| B4 Mobile-First Coordinator Dashboard | 3 | 5 | Time Sinker | Cut | Too big for 2 engineers; revisit after B1 and B3 |
+| B5 Step Progress Indicator | 2 | 1 | Fill-In | Later | Cheap polish; fold into B3 if time allows. |
+| B6 Driver Alert Notifications | 3 | 2 | Fill-In | Later | Helpful, but doesn't cut manual workarounds. |
+| B7 Contextual AI ETA Display | 2 | 3 | Time Sinker | Cut | The 11% adoption suggests low trust, not a workaround problem. |
+| B8 Fleet Analytics Manager View | 1 | 4 | Time Sinker | Cut | Serves execs, not the frontline persona. |
+| B9 Compliance Audit Trail Export | 2 | 2 | Fill-In | Later | Serves complains and Sales, not the coordinator's daily friction. |
+| B10 In-App Coordinator Training | 2 | 2 | Fill-In | Later | Doesn't move the metric |
 
-_____
+## Roadmap
+### NOW, Pilot (4 weeks, 3 accounts)
+- **B1 One-Click Compliance Checklist**, Attacks the biggest chunk (14.6 min); scope to one pre-filled form
+- **B3 Shift Handoff Wizard**, Saves ~6.8 min/day of the 31-min gap; guided flow is small.
 
-## PRD snippets
+### NEXT, GA Release (weeks 5-8)
+- **B2 Smart Daily Report Auto-Fill**, Strong for the metric, but AI is too heavy for a 4-week pilot.
 
-_The key elements of your simplified PRD._
+### LATER, backlog
+- **B5 Step Progress Indicator**, Cheap polish; fold into B3 if time allows.
+- **B6 Driver Alert Notifications**, Helpful, but doesn't cut manual workarounds.
+- **B9 Compliance Audit Trail Export**, Serves complains and Sales, not the coordinator's daily friction.
+- **B10 In-App Coordinator Training**, Doesn't move the metric
 
-_____
-
-## Wireframes / prototype
-
-_A visual or interactive model of your proposed solution._
-
-_[screenshot or link to your prototype]_
+### ✂ Cut List
+- **B4 Mobile-First Coordinator Dashboard**, Too big for 2 engineers; revisit after B1 and B3
+- **B7 Contextual AI ETA Display**, The 11% adoption suggests low trust, not a workaround problem.
+- **B8 Fleet Analytics Manager View**, Serves execs, not the frontline persona.
