@@ -1,17 +1,31 @@
-# Hypothesis & Success Metrics
+# Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md` — part of your submission.
-> Do the lab in the **Module 3 · Exercise Guide** (linked from the Module 3 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
+## Pre-work · Hypothesis check
+- **Role , who you are solving for (from M2):** A frontline fleet coordinator at an enterprise customer who manages real-time deliveries and routes throughout the shift.
+- **Goal , what this user is ultimately trying to achieve:** To coordinate routes and resolve delivery issues quickly, so critical fleet operations keep running on time.
+- **Friction / moment of misery , the specific pain blocking their goal:** RouteLogic has become too complicated  and the time-consuming for daily needs, so the coordinator keeps switching between RouteLogic, spreadsheets. Google Maps. phone calls and competing apps to manage live deliverables.
+- **Current workaround , the external tool or manual process they rely on (M2):** Spreadsheets, Google Maps, phone calls and competing applications.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** RouteLogic is losing frontline user adoption because its growing complexity slows down critical fleet operations, putting enterprise customer retention, revenue and competitive positions at risk
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** RouteLogic Velocity will transform RouteLogic into the fastest and simplest fleet coordination platform by prioritizing essential workflows, reducing operational friction and making advanced capabilities accessible when needed. Launching now is critical to prevent customer attrition, restore frontline adoption, protect enterprise revenue and regain competitive advantage.
 
-## Finalized product hypothesis
+## Read your data snapshots
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** yes, the low adoption suggests that users may be burdened by tools that do not provide sufficient value or fit their workflow. Drivers and coordinators rely heavily on the three core features, while adoption of other features remains low. In particular, shift scheduling module adoption among coordinators is only 42%, indicating potential usability issues, workflow friction, or a mismatch with their needs. This aligns with my M2 moments of misery, where unnecessary complexity and tools that fail to simplify daily work can create frustration rather than value. The focus should be on simplifying workflows and improving the usefulness of features rather than adding more tools.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Yes, the workflow data matches the manual process/ hack identified in my M2 moment of misery. The biggest pain point is Compliance Checks, which takes 14.6 minutes compared with the 3 minute benchmark-nearly 5 times longer. The significant drop-off after route assignment and during compliance checks suggests coordinators may be switching to manual workarounds to avoid the slow, cumbersome digital process. This creates frustration, wastes time, and explains why users avoid completing the workflow in RouteLogic. The tool needs to simplify complaince checks and reduce workflow friction.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** The cell that most directly maps to my persona's frustration is coordinator-compliance (CSAT 2.2/5.0). Scheduling is another major pain point, especially for Drivers ( 1.9/5.0) and Coordinators (2.6/5.0). The NPS decline from +18 to +12 ( a 30 point collapse), coupled with daily time lost increasing from approximately 9 to 31 minutes, confirms the urgency. The fact that 4 out of 5 accounts cite complexity as a churn reason indicates this is a structural workflow problem, not just an isolated usability issue. The initiative should prioritize simplifying Compliance and Scheduling workflows, reducing manual work arounds,and improving frontline user experience.
 
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
-## Success metrics
-
-| Metric | Type | Target | Why it matters |
-|---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+## Step 3 · Craft your hypothesis
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** RouteLogic has become too complicated  and the time-consuming for daily needs, so the coordinator keeps switching between RouteLogic, spreadsheets. Google Maps. phone calls and competing apps to manage live deliverables.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** 69% of coordinators abandon the workflow after route assignment
+Compliance checks take 14.6 minutes vs 3 minutes benchmark.
+coordinators lose 31 minutes daily to manual workarounds.
+Coordinators NPS declined from +18 to +12. Compliance CSAT for coordinators is 2.2 /5.0. 4 out of 5 accounts cite complexity as a churn reason.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Delivery coordinators who need to manage daily fleet dispatch, assign route, complete compliance checks, and coordinate workflows and disconnected tools.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Simplify the coordinator's dispatch and compliance workflow by reducing unnecessary steps, tool switching, manual work, and time spent completing daily operations.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Improve coordinator productivity and satisfaction, increase adoption and workflow completion, reduce customer frustration and ultimately improve customer retention while lowering churn risk.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Reduce daily time lost to manual workarounds from 31 minutes to less than 15 minutes per coordinator.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Maintain or improve core dispatch feature adoption and route-assignment performance, ensuring simplification does not negatively impact dispatch efficiency or operational accuracy.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** Run a 4 week pilot with coordinators. Scale if manual workaround time decrease by at least 30%, compliance workflow completion improves, and coordinator satisfaction increases without negatively impacting core dispatch performance.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on qualitative feedback about workflow complexity and quantitative evidence showing 31 minutes of daily wasted time, 69% workflow abandonment, and a Compliance CSAT score of 2.2/5, I believe that simplifying the dispatch and compliance workflow for delivery coordinators will reduce manual workarounds, improve workflow completion and user satisfaction, and increase customer retention, as measured by reducing daily time lost from 31 minutes to below 15 minutes within a 4-week pilot.
